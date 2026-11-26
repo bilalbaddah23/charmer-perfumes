@@ -1,0 +1,106 @@
+{
+  "brand": "Charmer Perfumes",
+  "contactMode": "instagram",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "https://www.instagram.com/charmer.perfumes/",
+  "hours": "Confirm current enquiry and collection hours with the team",
+  "hero": "/images/photo-3bbf5cf5f3eb4bd5.jpg",
+  "story": "/images/photo-597de4b82e82b256.jpg",
+  "galleryImages": [
+    "/images/photo-3bbf5cf5f3eb4bd5.jpg",
+    "/images/photo-ecae73cbb753d314.jpg",
+    "/images/photo-50108045f7b3aeb3.jpg",
+    "/images/photo-597de4b82e82b256.jpg",
+    "/images/photo-cefc99f7fc05871e.jpg"
+  ],
+  "products": [
+    {
+      "id": "lost-cherry-bottle-reference",
+      "name": "Lost Cherry Bottle Reference",
+      "collection": "Bottle references",
+      "audience": "The edit",
+      "family": "",
+      "description": "A business-published styled image shows a dark red bottle labelled Tom Ford Lost Cherry. This is a visual reference for an enquiry; the illustration does not independently verify ingredients, concentration, size or authenticity. Price and availability must be confirmed directly with the team.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm bottle size and edition"
+      ],
+      "images": [
+        "/images/photo-3bbf5cf5f3eb4bd5.jpg"
+      ],
+      "source": "https://www.instagram.com/charmer.perfumes/reel/DfCcFKAoM_l/"
+    },
+    {
+      "id": "my-way-bottle-reference",
+      "name": "My Way Bottle Reference",
+      "collection": "Bottle references",
+      "audience": "The edit",
+      "family": "",
+      "description": "A pale bottle labelled My Way / Giorgio Armani is shown in the business’s styled imagery. Ask the team about the exact edition, bottle size and current offering. Price and availability must be confirmed directly with the team.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm bottle size and edition"
+      ],
+      "images": [
+        "/images/photo-ecae73cbb753d314.jpg"
+      ],
+      "source": "https://www.instagram.com/charmer.perfumes/reel/DfAQUM9I-mc/"
+    },
+    {
+      "id": "aventus-bottle-reference",
+      "name": "Aventus Bottle Reference",
+      "collection": "Bottle references",
+      "audience": "The edit",
+      "family": "",
+      "description": "The business-published image presents a bottle labelled Creed Aventus. Decorative fruit and ingredient imagery is not treated as a verified scent-note list. Price and availability must be confirmed directly with the team.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm bottle size and edition"
+      ],
+      "images": [
+        "/images/photo-50108045f7b3aeb3.jpg"
+      ],
+      "source": "https://www.instagram.com/charmer.perfumes/reel/De9t7OWIfVG/"
+    },
+    {
+      "id": "mens-fragrance-edit",
+      "name": "Men’s Fragrance Edit",
+      "collection": "Collection inspiration",
+      "audience": "The edit",
+      "family": "",
+      "description": "Several differently shaped fragrance bottles are displayed together in a business-published collection image. Tell the team which pictured bottle interests you; this reference is not a bundle or a claim that every item is currently in stock. Price and availability must be confirmed directly with the team.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm bottle size and edition"
+      ],
+      "images": [
+        "/images/photo-597de4b82e82b256.jpg"
+      ],
+      "source": "https://www.instagram.com/charmer.perfumes/reel/DeG31h7ocor/"
+    },
+    {
+      "id": "roll-on-fragrance-reference",
+      "name": "Roll-On Fragrance Reference",
+      "collection": "Collection inspiration",
+      "audience": "The edit",
+      "family": "",
+      "description": "A business-published close-up shows a small roll-on bottle being applied to the skin. Ask the team to identify the scent, bottle size and current options before ordering. Price and availability must be confirmed directly with the team.",
+      "notes": [],
+      "price": null,
+      "sizes": [
+        "Confirm bottle size and edition"
+      ],
+      "images": [
+        "/images/photo-cefc99f7fc05871e.jpg"
+      ],
+      "source": "https://www.instagram.com/charmer.perfumes/reel/DeB3VVJoIb_/"
+    }
+  ],
+  "services": [],
+  "branches": []
+}
